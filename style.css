@@ -21,7 +21,7 @@ header[id="header"]{
 h2,h3{
     font-size: 1.5em;
 }
-body{ 
+body{
     font-family: 'Times New Roman';
     text-align: center;
 }
@@ -31,7 +31,7 @@ body{
 }
 section[class="bienvenue"] h2{
      clear: left;
-    
+
 
 }
 h1:hover{
@@ -63,13 +63,13 @@ img[title="image"]:hover{
      border: 1px solid black;
      color: rgb(250, 254, 254);
     }
-    
-        
-    
+
+
+
     #projet1{
         height: 200px;
         width: 200px;
-        
+
 
     }
     #projet1:active{
@@ -79,7 +79,22 @@ img[title="image"]:hover{
          border: 1px solid black;
          color: rgb(139, 143, 143);
     }
-    img[id="projet3"]{  
+    img[id="projet3"]{
         height: 200px;
         width: 200px;
     }
+
+    /* Animation d’entrée */
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+main section {
+animation: fadeIn 1s ease-out;
+}
